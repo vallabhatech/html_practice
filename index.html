@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Surishetty Harivallabha Sai — computer science student and developer building applied AI and web projects.">
+  <meta name="theme-color" content="#10151c">
+  <title>Harivallabha Sai | Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Harivallabha Sai, home">HS<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><span class="dot"></span> Hyderabad, India</p>
+          <h1>Hi, I’m<br><span>Harivallabha Sai.</span></h1>
+          <p class="lead">Computer science student building at the intersection of applied AI and web development.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core">&lt;/&gt;</div>
+          <span class="art-label">SYSTEM / ONLINE</span>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow">01 / Profile</p>
+        <h2>About me</h2>
+        <div class="about-grid">
+          <div class="panel">
+            <p>I’m Surishetty Harivallabha Sai, a B.Tech Computer Science student at CVR College of Engineering with a minor in AI and ML. I enjoy turning ideas into working software, from research prototypes to interactive web applications.</p>
+            <p>As an Android team lead with GDG on Campus CVR, I’ve helped mentor students and organize technical sessions. My interests include backend engineering, trustworthy AI and collaborative development.</p>
+          </div>
+          <aside class="panel facts" aria-label="Highlights">
+            <h3>Highlights</h3>
+            <ul><li>GDG on Campus CVR · Android Team Lead</li><li>IEEE Summer of Code 2025 · Top 50</li><li>CodeStone 1.0 · First prize with Team CodeNyx</li></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="section tinted">
+      <div class="container">
+        <p class="eyebrow">02 / Toolkit</p><h2>Technical skills</h2>
+        <div class="cards">
+          <article class="panel"><h3>Languages</h3><ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li></ul></article>
+          <article class="panel"><h3>Web &amp; backend</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>React</li><li>FastAPI</li><li>Next.js</li></ul></article>
+          <article class="panel"><h3>AI &amp; tools</h3><ul class="tags"><li>PyTorch</li><li>OpenCV</li><li>Git</li><li>Docker</li><li>MongoDB</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="eyebrow">03 / Selected work</p><h2>Projects</h2>
+        <div class="filters" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="security" aria-pressed="false">Security</button>
+        </div>
+        <p id="project-status" class="sr-only" role="status"></p>
+        <div class="cards project-grid">
+          <article class="panel project" data-category="ai security"><p class="project-type">AI / Media forensics</p><h3>V.E.R.I.T.A.S.</h3><p>Media forensics prototype combining neural and visual signals to assess deepfake risk.</p><ul class="tags"><li>Python</li><li>PyTorch</li><li>FastAPI</li></ul></article>
+          <article class="panel project" data-category="ai web"><p class="project-type">AI / Wellness</p><h3>CareSync</h3><p>AI-assisted mental wellness application with a web interface and conversational support.</p><ul class="tags"><li>Next.js</li><li>Python</li><li>MongoDB</li></ul></article>
+          <article class="panel project" data-category="security"><p class="project-type">Security / Monitoring</p><h3>KaalDrishti</h3><p>Endpoint monitoring prototype combining telemetry, rules and anomaly detection with an alerts dashboard.</p><ul class="tags"><li>Python</li><li>Isolation Forest</li></ul></article>
+          <article class="panel project" data-category="web security"><p class="project-type">Web / Blockchain</p><h3>TrustChain</h3><p>Certificate integrity project using SHA-256 hashes and blockchain records for verification.</p><ul class="tags"><li>Solidity</li><li>Hardhat</li><li>Express</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section id="education" class="section tinted">
+      <div class="container">
+        <p class="eyebrow">04 / Academics</p><h2>Education</h2>
+        <article class="panel education"><p class="project-type">2023 – 2027</p><h3>B.Tech · Computer Science and Engineering</h3><p>CVR College of Engineering, Hyderabad</p><p>Minor in Artificial Intelligence and Machine Learning</p></article>
+      </div>
+    </section>
+    <section id="contact" class="section">
+      <div class="container">
+        <p class="eyebrow">05 / Connect</p><h2>Get in touch</h2>
+        <div class="about-grid">
+          <div><p>Interested in collaborating or discussing an opportunity? Connect with me on GitHub or LinkedIn.</p>
+            <div class="actions"><a class="button secondary" href="https://github.com/vallabhatech">GitHub ↗</a><a class="button secondary" href="https://www.linkedin.com/in/vallabha-tech/">LinkedIn ↗</a></div>
+          </div>
+          <form class="panel" id="contact-form">
+            <h3>Prepare a message</h3>
+            <label for="name">Your name</label><input id="name" name="name" required maxlength="100" autocomplete="name">
+            <label for="email">Your email</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email">
+            <label for="message">Message</label><textarea id="message" name="message" rows="4" required minlength="10" maxlength="2000"></textarea>
+            <p class="hint">Copy your message to share through LinkedIn.</p>
+            <button class="button primary" type="submit">Copy message</button>
+            <p id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year">2026</span> Harivallabha Sai</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
